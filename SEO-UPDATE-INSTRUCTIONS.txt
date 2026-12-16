@@ -1,0 +1,18 @@
+ROAD RAKSHAK RSA - SEO UPDATE
+
+Upload ALL files in this folder to the ROOT of the GitHub repository connected to Netlify.
+Keep index.html, style.css and script.js in the root. Add the four new HTML pages,
+robots.txt and sitemap.xml in the same root folder.
+
+After Netlify deploys:
+1. Open https://roadrakshakrsa.in/sitemap.xml and confirm it loads.
+2. Open Google Search Console > Sitemaps and submit: sitemap.xml
+3. Use URL Inspection for the homepage and each new service page, then request indexing.
+4. Check each Call and WhatsApp button on a phone.
+
+Important:
+- This package does not guarantee Google rankings or indexing.
+- The current site content was used. No exact street address, pricing, service hours,
+  response-time promise or additional service capability was invented.
+- Verify phone numbers, service coverage and all business details before publishing.
+- Add genuine original photos and ask real customers for honest Google reviews.
